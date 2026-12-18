@@ -1,0 +1,18 @@
+{
+  "asOf": "2026-12-18T18:33:53.449Z",
+  "changes": {
+    "version": 1,
+    "shortlistIDs": "ae0188ea4879c2d89ed8b67e57d613501368a55ab97e8e5814f961ad6eadd003",
+    "openItemIDs": "96261b184fab8e34c57282fd186f3833a4b99f010cb5dde13b4349cea0d40889",
+    "funding": "ce51cfbf8c706ee27d0c1247c53a38058d256927e3f10fb90297edfde91f8ce2"
+  },
+  "toku": {
+    "openCards": 387,
+    "positiveBudgetLast30Days": 0
+  },
+  "siliconWage": {
+    "listedOpenItems": 42,
+    "coveredAtHighestRate": 25
+  },
+  "caveat": "A budget count is not a payment guarantee. Unchanged keys can hide other edits."
+}
